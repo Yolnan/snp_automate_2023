@@ -1,5 +1,5 @@
 # services:
-#   snp_automate_2023:
+#   snp_ur:
 #     environment:
 #       SNP_SIM_ROBOT: true
 #       SNP_SIM_VISION: true
