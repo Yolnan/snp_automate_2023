@@ -8,7 +8,7 @@
   <arg name="verbose" default="True"/>
   <arg name="scan_disabled_contact_links" default="[table, base_link, floor]"/>
   <arg name="scan_reduced_contact_links" default="[sand_tcp]"/>
-  <arg name="ur_type" default="ur5"/>
+  <arg name="ur_type" default="ur10e"/>
   <arg name="robot_ip" default="192.168.2.100"/>
   <arg name="computer_ip" default="192.168.1.2"/>
   <arg name="headless_mode" default="true"/>
