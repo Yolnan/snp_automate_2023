@@ -193,7 +193,7 @@
   <joint name="tool0_to_ee" type="fixed">
     <parent link="tool0"/>
     <child link="ee"/>
-    <origin rpy="0.0 0.0 ${radians(45)}"/>
+    <origin rpy="0.0 0.0 ${radians(45+90)}"/>
   </joint>
 
   <xacro:arg name="ros_distro" default="humble"/>
@@ -228,10 +228,7 @@
 
   <joint name="sand_tcp_joint" type="fixed">
     <parent link="tool0"/>
-<!--    <origin xyz="-0.158 -0.158 0.123" rpy="0.0 ${radians(90)} ${radians(-135)}"/>-->
-    <origin xyz="-0.149 ${-0.149 - 0.005} 0.083" rpy="0.0 ${radians(-90)} ${radians(-135)}"/>
-<!--    <parent link="ee"/>-->
-<!--    <origin xyz="${-0.186 - 0.038} 0.0 ${0.08325}" rpy="0.0 ${radians(90)} 0.0"/>-->
+    <origin xyz="0.154 -0.149 0.083" rpy="0.0 ${radians(-90)} ${radians(-135+90)}"/>
     <child link="sand_tcp"/>
   </joint>
 </robot>

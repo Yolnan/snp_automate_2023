@@ -40,7 +40,7 @@
   <include file="$(find-pkg-share snp_automate_2023)/launch/calibration_publisher.launch.py">
     <arg name="camera_calibration_file" value="$(find-pkg-share snp_automate_2023)/config/calibration.yaml"/>
     <arg name="camera_frame" value="camera_color_optical_frame"/>
-    <arg name="camera_mount_frame" value="motoros2/r1/flange"/>
+    <arg name="camera_mount_frame" value="flange"/>
     <arg name="target_frame" value="cal_target_frame"/>
     <arg name="target_mount_frame" value="base_link"/>
   </include>
