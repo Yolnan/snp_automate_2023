@@ -160,6 +160,7 @@
       <arg name="initial_joint_controller" value="joint_trajectory_controller"/>
       <arg name="controllers_file" value="$(var controllers_file)"/>
       <arg name="use_fake_hardware" value="$(var sim_robot)"/>
+      <arg name="fake_sensor_commands" value="$(var sim_robot)"/>
     </include>
   </group>
 </launch>
